@@ -1,0 +1,7 @@
+url: https://tada.science/tada.pkgdown/
+
+template:
+  package: tada.pkgdown
+
+home:
+  title: The pkgdown template of tada.science packages

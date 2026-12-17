@@ -1,0 +1,35 @@
+# Defaults for the websites of tada.science packages. A package's own
+# _pkgdown.yml is merged over this file: it sets its url, home, reference and
+# articles, and may override anything here.
+
+template:
+  bootstrap: 5
+  bslib:
+    primary: "#A64E76"
+    # A little darker than the pink of tada.science: links are also read on the
+    # honeycomb.
+    link-color: "#9C4870"
+    body-color: "#373A3C"
+    base_font:
+      google:
+        family: Source Sans Pro
+        wght: [400, 600, 700]
+        ital: [0, 1]
+
+navbar:
+  structure:
+    left: [reference, articles, news]
+    right: [search, tada, github]
+  components:
+    tada:
+      # The rest of the wordmark is in extra.scss: HTML is not read here.
+      text: "⬢"
+      href: https://tada.science
+      aria-label: tada.science
+
+footer:
+  structure:
+    left: tada
+    right: built_with
+  components:
+    tada: "Made at [tada<span class='tada-hex'>⬢</span>science](https://tada.science) by Romain François."

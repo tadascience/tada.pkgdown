@@ -1,0 +1,22 @@
+Package: tada.pkgdown
+Title: The 'pkgdown' Template of 'tada.science' Packages
+Version: 0.0.0.9000
+Authors@R: c(
+    person("Romain", "François", email = "romain@tada.science",
+        role = c("aut", "cre")),
+    person("tada.science", role = "cph"))
+Description: A 'pkgdown' template package that gives the websites of
+    'tada.science' packages the look of <https://tada.science>: its colours
+    and fonts, a honeycomb down the right of the page, and the
+    'tada.science' wordmark in the navigation bar and the footer.
+License: MIT + file LICENSE
+URL: https://github.com/tadascience/tada.pkgdown
+BugReports: https://github.com/tadascience/tada.pkgdown/issues
+Depends:
+    R (>= 4.2)
+Suggests:
+    pkgdown (>= 2.1.0)
+Config/Needs/website: local::.
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.2
