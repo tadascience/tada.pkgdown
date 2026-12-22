@@ -10,6 +10,12 @@ R packages. No R functions.
   over it.
 - `inst/pkgdown/extra.scss`: styles, compiled into each site's Bootstrap
   theme before the package's own `pkgdown/extra.scss`.
+- `inst/pkgdown/assets/doc-popup.js`: what the documentation says of the
+  function pointed at, in a popup, read from the pkgdown page that the link
+  goes to. `inst/pkgdown/templates/in-header.html` loads it, and its styles
+  are at the end of `extra.scss`. r-jupyter/jupyter.pkgdown has the same
+  script and styles: change both together. Pages come from other sites: copy
+  their text with `copy()`, never insert their HTML.
 - `_pkgdown.yml` at the root: this package's own website, built with the
   template, which checks that it compiles.
 
