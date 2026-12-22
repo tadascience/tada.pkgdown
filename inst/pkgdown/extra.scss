@@ -139,6 +139,13 @@ pre {
   border-radius: 0.375rem;
 }
 
+/* Functions link to their documentation: underlined, they are hard to read
+   in a block of code. Only the one pointed at is. */
+
+pre code a:any-link:not(:hover, :focus-visible) {
+  text-decoration: none;
+}
+
 footer {
   border-top: 1px solid var(--tada-border);
 }
